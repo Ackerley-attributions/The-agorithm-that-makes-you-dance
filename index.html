@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Attributions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Unbounded:wght@300;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #0a0a0a;
+    --surface: #111111;
+    --border: rgba(255,255,255,0.07);
+    --accent: #e8ff47;
+    --text: #f0ece0;
+    --muted: #555;
+    --mono: 'Space Mono', monospace;
+    --display: 'Unbounded', sans-serif;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--mono);
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 100vh;
+    padding: 4rem 2rem 6rem;
+  }
+
+  .page-wrap {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+
+  header {
+    margin-bottom: 4rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 2rem;
+  }
+
+  h1 {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    letter-spacing: -0.02em;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 0.75rem;
+  }
+
+  .subtitle {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--muted);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+
+  .source-list {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .source {
+    display: grid;
+    grid-template-columns: 3.5rem 1fr;
+    gap: 0 1.5rem;
+    padding: 1.25rem 0;
+    border-bottom: 1px solid var(--border);
+    align-items: start;
+  }
+
+  .source:first-child {
+    border-top: 1px solid var(--border);
+  }
+
+  .source-num {
+    font-family: var(--display);
+    font-size: 10px;
+    font-weight: 300;
+    color: var(--muted);
+    letter-spacing: 0.1em;
+    padding-top: 2px;
+  }
+
+  .source-title {
+    font-family: var(--mono);
+    font-weight: 700;
+    font-size: 13px;
+    color: var(--text);
+    margin-bottom: 2px;
+  }
+
+  .source-desc {
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 6px;
+    font-style: italic;
+  }
+
+  .links {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .link {
+    font-size: 11px;
+    color: var(--accent);
+    text-decoration: none;
+    opacity: 0.7;
+    transition: opacity 0.15s;
+    word-break: break-all;
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+  }
+
+  .link::before {
+    content: '→';
+    font-size: 10px;
+    flex-shrink: 0;
+  }
+
+  .link:hover {
+    opacity: 1;
+    text-decoration: underline;
+  }
+
+  .no-link {
+    font-size: 11px;
+    color: var(--muted);
+    font-style: italic;
+  }
+
+  footer {
+    margin-top: 5rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .footer-count {
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .disclaimer {
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.8;
+    max-width: 560px;
+  }
+
+  .disclaimer a {
+    color: var(--accent);
+    opacity: 0.7;
+    text-decoration: none;
+  }
+
+  .disclaimer a:hover {
+    opacity: 1;
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+<div class="page-wrap">
+  <header>
+    <h1>Attributions</h1>
+    <p class="subtitle">Sources &amp; References</p>
+  </header>
+
+  <div class="source-list">
+
+    <div class="source">
+      <span class="source-num">01</span>
+      <div class="source-body">
+        <div class="source-title">Switch Angel</div>
+        <div class="source-desc">In the beginning, there was trance</div>
+        <div class="links">
+          <a class="link" href="https://www.youtube.com/watch?v=hFSwWzxrqUA" target="_blank">youtube.com/watch?v=hFSwWzxrqUA</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">02</span>
+      <div class="source-body">
+        <div class="source-title">The Secret History of Hacking (2001)</div>
+        <div class="links">
+          <a class="link" href="https://archive.org/details/The_Secret_History_Of_Hacking" target="_blank">archive.org/details/The_Secret_History_Of_Hacking</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">03</span>
+      <div class="source-body">
+        <div class="source-title">Jens-David Krogman</div>
+        <div class="source-desc">30.04.2000 · Technology 10 · Schallwerk Hamburg</div>
+        <div class="links">
+          <a class="link" href="https://www.youtube.com/watch?v=Yjfh0f9CKss" target="_blank">youtube.com/watch?v=Yjfh0f9CKss</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">04</span>
+      <div class="source-body">
+        <div class="source-title">McMaster Laptop Orchestra</div>
+        <div class="source-desc">Live Coding — FRESH 2010 by mcmastercyborc</div>
+        <div class="links">
+          <a class="link" href="https://www.youtube.com/watch?v=CE3YObAeXDU" target="_blank">youtube.com/watch?v=CE3YObAeXDU</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">05</span>
+      <div class="source-body">
+        <div class="source-title">Robert Andrews</div>
+        <div class="source-desc">Alex McLean performs</div>
+        <div class="links">
+          <a class="link" href="https://www.youtube.com/watch?v=C0nE9GwyImw" target="_blank">youtube.com/watch?v=C0nE9GwyImw</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">06</span>
+      <div class="source-body">
+        <div class="source-title">Texas Chainsaw Massacre (1974)</div>
+        <div class="no-link">Film</div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">07</span>
+      <div class="source-body">
+        <div class="source-title">Resident Advisor</div>
+        <div class="source-desc">Algorave Generation</div>
+        <div class="links">
+          <a class="link" href="https://www.youtube.com/watch?v=S2EZqikCIfY&t=34s" target="_blank">youtube.com/watch?v=S2EZqikCIfY</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">08</span>
+      <div class="source-body">
+        <div class="source-title">Char Stiles</div>
+        <div class="source-desc">Pixel Worship</div>
+        <div class="links">
+          <a class="link" href="https://www.youtube.com/watch?v=hlwBp2RKS9I" target="_blank">youtube.com/watch?v=hlwBp2RKS9I</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">09</span>
+      <div class="source-body">
+        <div class="source-title">DJ Dave</div>
+        <div class="source-desc">Castles</div>
+        <div class="links">
+          <a class="link" href="https://www.youtube.com/watch?v=IqhKVEsSkls" target="_blank">youtube.com/watch?v=IqhKVEsSkls</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">10</span>
+      <div class="source-body">
+        <div class="source-title">DJ Dave + Switch Angel</div>
+        <div class="source-desc">Cycles</div>
+        <div class="links">
+          <a class="link" href="https://www.youtube.com/watch?v=Mbeku_nj0Nk" target="_blank">youtube.com/watch?v=Mbeku_nj0Nk</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">11</span>
+      <div class="source-body">
+        <div class="source-title">Jake Sondy</div>
+        <div class="source-desc">BackOfTheClubBreakcore — BasementTrack11 / basementTracks3_9.mp3 / NINAJIRACHI Live Coding Mix</div>
+        <div class="links">
+          <a class="link" href="https://www.youtube.com/watch?v=tgALV1n_Ne8" target="_blank">youtube.com/watch?v=tgALV1n_Ne8</a>
+          <a class="link" href="https://www.youtube.com/watch?v=S0UqHr9NcPU" target="_blank">youtube.com/watch?v=S0UqHr9NcPU</a>
+          <a class="link" href="https://www.youtube.com/watch?v=PK5uKV6IwJ0" target="_blank">youtube.com/watch?v=PK5uKV6IwJ0</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">12</span>
+      <div class="source-body">
+        <div class="source-title">Alex McLean</div>
+        <div class="source-desc">Canute live coding + drums at Jubez Karlsruhe Algorave</div>
+        <div class="links">
+          <a class="link" href="https://www.youtube.com/watch?v=uAq4BAbvRS4&t=617s" target="_blank">youtube.com/watch?v=uAq4BAbvRS4</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">13</span>
+      <div class="source-body">
+        <div class="source-title">Disco Elysium (2019)</div>
+        <div class="no-link">Video game</div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">14</span>
+      <div class="source-body">
+        <div class="source-title">Eulerroom</div>
+        <div class="source-desc">DOMMUNE Tokyo — live coding performances — algorave tokyo x yorkshire</div>
+        <div class="links">
+          <a class="link" href="https://www.youtube.com/watch?v=Tjf-NJNfOP4" target="_blank">youtube.com/watch?v=Tjf-NJNfOP4</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">15</span>
+      <div class="source-body">
+        <div class="source-title">Jake Sondy</div>
+        <div class="links">
+          <a class="link" href="https://www.instagram.com/reel/DPVhMBGgNZn/" target="_blank">instagram.com/reel/DPVhMBGgNZn</a>
+          <a class="link" href="https://www.tiktok.com/@jakesondy/video/7557664696271260942" target="_blank">tiktok.com/@jakesondy/video/7557664696271260942</a>
+          <a class="link" href="https://www.instagram.com/reel/DRKABEfEavu/" target="_blank">instagram.com/reel/DRKABEfEavu</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">16</span>
+      <div class="source-body">
+        <div class="source-title">@sza</div>
+        <div class="links">
+          <a class="link" href="https://www.instagram.com/reel/DRKABEfEavu/" target="_blank">instagram.com/reel/DRKABEfEavu</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">17</span>
+      <div class="source-body">
+        <div class="source-title">Vogue</div>
+        <div class="source-desc">Live at Met Gala 2026 with Vogue</div>
+        <div class="links">
+          <a class="link" href="https://www.youtube.com/watch?v=hCjBNYbN_1I" target="_blank">youtube.com/watch?v=hCjBNYbN_1I</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">18</span>
+      <div class="source-body">
+        <div class="source-title">Grimes at UMF</div>
+        <div class="source-desc">Grimes DJ set at Ultra Music Festival</div>
+        <div class="links">
+          <a class="link" href="https://www.youtube.com/watch?v=XAIDGM0pEIA" target="_blank">youtube.com/watch?v=XAIDGM0pEIA</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">19</span>
+      <div class="source-body">
+        <div class="source-title">AI DJ</div>
+        <div class="source-desc">Dreambeats! Melodic Trance Journey 2025 Vol. 43 — Best Emotional Progressive Trance EDM Mix</div>
+        <div class="links">
+          <a class="link" href="https://www.youtube.com/watch?v=0gPJRVtNlIM" target="_blank">youtube.com/watch?v=0gPJRVtNlIM</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">20</span>
+      <div class="source-body">
+        <div class="source-title">DJ Ray I</div>
+        <div class="source-desc">🚨 DJ Ray I 🚨 (AKA) DJ AI Ray — "This Was Our Therapy" Best Vocal Trance 2025</div>
+        <div class="links">
+          <a class="link" href="https://www.youtube.com/watch?v=Xu1zBc9y7tg" target="_blank">youtube.com/watch?v=Xu1zBc9y7tg</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">21</span>
+      <div class="source-body">
+        <div class="source-title">@anhsminh.z</div>
+        <div class="links">
+          <a class="link" href="https://www.instagram.com/p/C6fFoCFMJqB/?img_index=7" target="_blank">instagram.com/p/C6fFoCFMJqB</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">22</span>
+      <div class="source-body">
+        <div class="source-title">@mano_storney</div>
+        <div class="links">
+          <a class="link" href="https://www.instagram.com/reel/C-bqaNipnRw/" target="_blank">instagram.com/reel/C-bqaNipnRw</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">23</span>
+      <div class="source-body">
+        <div class="source-title">@itsaronofficial</div>
+        <div class="links">
+          <a class="link" href="https://www.instagram.com/p/ChZwT6DF1kC/" target="_blank">instagram.com/p/ChZwT6DF1kC</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">24</span>
+      <div class="source-body">
+        <div class="source-title">livecodenyc</div>
+        <div class="source-desc">DJ Dave &amp; Char Stiles Livecoding Performance @ Algowave Algorave</div>
+        <div class="links">
+          <a class="link" href="https://www.youtube.com/watch?v=7qfCeIgtllY" target="_blank">youtube.com/watch?v=7qfCeIgtllY</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">25</span>
+      <div class="source-body">
+        <div class="source-title">Dan Gorelick</div>
+        <div class="source-desc">Livecoded Compositions — "Drives on Fire" // Char Stiles &amp; Dan Gorelick</div>
+        <div class="links">
+          <a class="link" href="https://www.youtube.com/watch?v=LDqLSDCKUZY" target="_blank">youtube.com/watch?v=LDqLSDCKUZY</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">26</span>
+      <div class="source-body">
+        <div class="source-title">Algorithmic Art Assembly</div>
+        <div class="source-desc">Char Stiles at Algorithmic Art Assembly, 2026 (normalized volume)</div>
+        <div class="links">
+          <a class="link" href="https://www.youtube.com/watch?v=8M5G6_QyzmI&t=1043s" target="_blank">youtube.com/watch?v=8M5G6_QyzmI</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">27</span>
+      <div class="source-body">
+        <div class="source-title">Site Gallery</div>
+        <div class="source-desc">Lucy Cheesman — Learn how to make music through live coding</div>
+        <div class="links">
+          <a class="link" href="https://www.youtube.com/watch?v=QRJ0xrjLj6A&t=1305s" target="_blank">youtube.com/watch?v=QRJ0xrjLj6A</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">28</span>
+      <div class="source-body">
+        <div class="source-title">b1tdreamer</div>
+        <div class="source-desc">World Code Music — Livecoding session #8:08 TopLap BCN</div>
+        <div class="links">
+          <a class="link" href="https://www.youtube.com/watch?v=w24EerIyI0Y" target="_blank">youtube.com/watch?v=w24EerIyI0Y</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">29</span>
+      <div class="source-body">
+        <div class="source-title">Raffael Seyfried</div>
+        <div class="source-desc">Transnodal (Piano and SuperCollider LiveCoding)</div>
+        <div class="links">
+          <a class="link" href="https://www.youtube.com/watch?v=KZGFber1pT8" target="_blank">youtube.com/watch?v=KZGFber1pT8</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">30</span>
+      <div class="source-body">
+        <div class="source-title">Eulerroom</div>
+        <div class="source-desc">Longest Night Stream December 2021 — Rafrobeat — 2021-12-22 00:00</div>
+        <div class="links">
+          <a class="link" href="https://www.youtube.com/watch?v=XIdP7yojCR8" target="_blank">youtube.com/watch?v=XIdP7yojCR8</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">31</span>
+      <div class="source-body">
+        <div class="source-title">Switch Angel</div>
+        <div class="source-desc">Switch Angel — In the beginning, there was Trance (Official)</div>
+        <div class="links">
+          <a class="link" href="https://www.youtube.com/watch?v=hFSwWzxrqUA" target="_blank">youtube.com/watch?v=hFSwWzxrqUA</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="source">
+      <span class="source-num">32</span>
+      <div class="source-body">
+        <div class="source-title">DJ Dave</div>
+        <div class="source-desc">DJ Dave — Easy (Live Coded Video)</div>
+        <div class="links">
+          <a class="link" href="https://www.youtube.com/watch?v=JiQHclg_648" target="_blank">youtube.com/watch?v=JiQHclg_648</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    <span class="footer-count">32 sources</span>
+    <p class="disclaimer">
+      Ackerley does not own the rights to any of the videos featured in this work. All third-party content is used under fair use. If you have been incorrectly attributed, or would like to be added or removed, please contact us at <a href="mailto:hello@ackerleycreative.com">hello@ackerleycreative.com</a>
+    </p>
+  </footer>
+</div>
+</body>
+</html>
